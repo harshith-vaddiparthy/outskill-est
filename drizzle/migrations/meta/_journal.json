@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1797715641485,
+      "tag": "0000_create_crm_tables",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1797718196192,
+      "tag": "0001_create_assistant_messages",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1797718225958,
+      "tag": "0002_tune_assistant_message_policies",
+      "breakpoints": true
+    }
+  ]
+}
